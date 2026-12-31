@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Turnleaf</string>
+<key>CFBundleIdentifier</key><string>io.github.mxszin.turnleaf</string>
+<key>CFBundleExecutable</key><string>Turnleaf</string>
+<key>CFBundleIconFile</key><string>Turnleaf.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>7</string>
+<key>CFBundleShortVersionString</key><string>1.5.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDocumentsFolderUsageDescription</key><string>Turnleaf opens projects and local chat files you select.</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>en</string><string>ru</string></array>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+</dict></plist>
